@@ -25,7 +25,15 @@ Users can register by providing a username and password. They can reset their ac
 * As a user, I want to be able to create, edit, and update my account profile.
 
 ## Create and Access Favorites - User
+Users that are logged in can save their favorite spots/frequent locations and view them separately.
+* As a user, I want to be able to add a new location as a favorite.
+* As a user, I want to be able to remove a location from my favorites.
+* As a user, I want to be able to view all my favorited locations.
+
 ## Search for Location - User
+Users can use the search bar to search for a new location or destination. The result will show nearby accessible ramps and accessible signals with distance and status.
+* As a user, I want to be able to search for a new location.
+
 ## Report/Resolve Location Issues - User
 ## View Map - User
 Users can view an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
@@ -35,6 +43,7 @@ Users can view an interactive map of NYC which displays pins representing access
 * As a user, I want to be able to see my favorited locations within the city.
 ## Report/Resolve Location Issues - Admin
 ## CRUD operations on Location - Admin
+Admin can perform CRUD operations to manage the database of accessible infrastructure across NYC.
 * As an admin, I want to be able to create newly accessible infrastructure data across NYC.
 * As an admin, I want to be able to update existing accessible infrastructure data across NYC. 
 * As an admin, I want to be able to delete existing accessible infrastructure data across NYC.

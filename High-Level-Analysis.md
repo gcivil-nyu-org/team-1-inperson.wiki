@@ -19,10 +19,9 @@ our Admin is another user group that helps moderate the database. They can view 
 ## Account Registration & Management - User
 ## Create and Access Favorites - User
 ## Search for Location - User
-## Update Location Status - User
-## Update Location Status - User
+## Report/Resolve Location Issues - User
 ## View Map - User
-## Update Location Status - Admin
+## Report/Resolve Location Issues - Admin
 ## CRUD operations on Location - Admin
 ## View Map - Admin
 

@@ -41,8 +41,6 @@ Users that are logged in can report an accessible location as inaccessible by pr
 * As a user, I want to be able to optionally write details about the inaccessibility.
 * As a user, I want to be able to revert an inaccessible location as accessible.
 
-
-
 ## View Map - User
 Users can view an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
 * As a user, I want to be able to browse accessible infrastructure across NYC.

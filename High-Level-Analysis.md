@@ -17,7 +17,7 @@ Admin is another user group that helps moderate the database. They can view new 
 
 # Epics
 ## Account Registration & Management - User
-Users can register by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile.
+Users can register by providing an email and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile.
 
 * As a user, I want to be able to create an account by providing an email, username, and password.
 * As a user, I want to be able to log into my account using my username and password.

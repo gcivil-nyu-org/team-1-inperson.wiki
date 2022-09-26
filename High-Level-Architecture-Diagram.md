@@ -1,3 +1,3 @@
-This is the High Level Architecture Diagram
+This is the High-Level Architecture Diagram
 
-![Information Architecture drawio](https://user-images.githubusercontent.com/31386718/192193767-62a6d532-52ef-4134-9e3c-172de71d85a4.png)
+![Information Architecture](https://user-images.githubusercontent.com/90478753/192314662-3dd425ae-ae22-4aac-be50-36eb98f29f1b.png)

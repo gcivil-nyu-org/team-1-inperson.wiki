@@ -19,6 +19,11 @@ Admin is another user group that helps moderate the database. They can view new 
 ## Account Registration & Management - User
 Users can register by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile.
 
+* As a user, I want to be able to create an account by providing an email, username, and password.
+* As a user, I want to be able to log into my account using my username and password.
+* As a user, I want to be able to reset my account via email if I forget my password or username.
+* As a user, I want to be able to create, edit, and update my account profile.
+
 ## Create and Access Favorites - User
 ## Search for Location - User
 ## Report/Resolve Location Issues - User
@@ -30,6 +35,10 @@ Users can view an interactive map of NYC which displays pins representing access
 * As a user, I want to be able to see my favorited locations within the city.
 ## Report/Resolve Location Issues - Admin
 ## CRUD operations on Location - Admin
+* As an admin, I want to be able to create newly accessible infrastructure data across NYC.
+* As an admin, I want to be able to update existing accessible infrastructure data across NYC. 
+* As an admin, I want to be able to delete existing accessible infrastructure data across NYC.
+* As an admin, I want to be able to see accessible infrastructure across NYC.
 ## View Map - Admin
 
 

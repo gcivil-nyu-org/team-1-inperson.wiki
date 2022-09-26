@@ -23,6 +23,11 @@ Users can register by providing a username and password. They can reset their ac
 ## Search for Location - User
 ## Report/Resolve Location Issues - User
 ## View Map - User
+Users can view an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
+* As a user, I want to be able to browse accessible infrastructure across NYC.
+* As a user, I want to be able to easily distinguish the three types of infrastructure. 
+* As a user, I want to be able to filter infrastructure to display only what I want to see.
+* As a user, I want to be able to see my favorited locations within the city.
 ## Report/Resolve Location Issues - Admin
 ## CRUD operations on Location - Admin
 ## View Map - Admin

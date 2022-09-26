@@ -17,3 +17,14 @@ our Admin is another user group that helps moderate the database. They can view 
 
 
 # Epics
+## Account Registration & Management - User
+## Create and Access Favorites - User
+## Search for Location - User
+## Update Location Status - User
+## Update Location Status - User
+## View Map - User
+## Update Location Status - Admin
+## CRUD operations on Location - Admin
+## View Map - Admin
+
+

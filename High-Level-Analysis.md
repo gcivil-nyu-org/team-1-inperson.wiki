@@ -17,6 +17,8 @@ our Admin is another user group that helps moderate the database. They can view 
 
 # Epics
 ## Account Registration & Management - User
+Users can register by providing a username and password. They can reset their accounts if they forget the password. They can log in to our website with the accounts they created. They can also edit their profile.
+
 ## Create and Access Favorites - User
 ## Search for Location - User
 ## Report/Resolve Location Issues - User

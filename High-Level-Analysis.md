@@ -26,6 +26,7 @@ Users can register by providing an email and password. They can reset their acco
 
 ## Create and Access Favorites - User
 Users that are logged in can save their favorite spots/frequent locations and view them separately.
+
 * As a user, I want to be able to add a new location as a favorite.
 * As a user, I want to be able to remove a location from my favorites.
 * As a user, I want to be able to view all my favorited locations.
@@ -43,17 +44,30 @@ Users that are logged in can report an accessible location as inaccessible by pr
 
 ## View Map - User
 Users can view an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
+
 * As a user, I want to be able to browse accessible infrastructure across NYC.
 * As a user, I want to be able to easily distinguish the three types of infrastructure. 
 * As a user, I want to be able to filter infrastructure to display only what I want to see.
 * As a user, I want to be able to see my favorited locations within the city.
+
 ## Report/Resolve Location Issues - Admin
+As a super user, Admin also has all control over reporting an accessible location as inaccessible by providing a timestamp and additional details. If the place is accessible again, then they can remove the inaccessible flag and mark the place as accessible. 
+
+* As an admin, I want to be able to report an accessible location as inaccessible.
+* As an admin, I want to be able to optionally write details about the inaccessibility.
+* As an admin, I want to be able to revert an inaccessible location as accessible.
+
 ## CRUD operations on Location - Admin
 Admin can perform CRUD operations to manage the database of accessible infrastructure across NYC.
+
 * As an admin, I want to be able to create newly accessible infrastructure data across NYC.
 * As an admin, I want to be able to update existing accessible infrastructure data across NYC. 
 * As an admin, I want to be able to delete existing accessible infrastructure data across NYC.
 * As an admin, I want to be able to see accessible infrastructure across NYC.
+
 ## View Map - Admin
+Admin will have the similar view of an interactive map of NYC as normal users which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed.
 
-
+* As an admin, I want to be able to browse accessible infrastructure across NYC.
+* As an admin, I want to be able to easily distinguish the three types of infrastructure. 
+* As an admin, I want to be able to filter infrastructure to display only what I want to see.

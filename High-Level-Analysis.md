@@ -47,7 +47,7 @@ Users can use the search bar to search for a new location or destination. The re
 * As a user, I want to be able to filter infrastructure by type to display only what I want to see.
 * As a user, I want to be able to filter infrastructure by status to display only currently accessible/inaccessible ones.
 * As a user, I want to be able to filter infrastructure to display only my favorited locations.
-* As a user I want the map to be screen reader compatible so that people with low vision or blindness can access it.
+* As a user, I want textual information displayed for each pin so I can access information with my screen reader.
 
 ## Report/Resolve Location Issues - Admin
 As a super user, Admin also has all control over reporting an accessible location as inaccessible by providing a timestamp and additional details. If the place is accessible again, then they can remove the inaccessible flag and mark the place as accessible. 

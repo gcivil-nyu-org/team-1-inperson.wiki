@@ -41,11 +41,13 @@ Users that are logged in can report an accessible location as inaccessible by pr
 ## Search Location and View Map - User
 Users can use the search bar to search for a new location or destination. The result will show an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
 
-* As a user, I want to be able to search for a new location.
-* As a user, I want to be able to browse accessible infrastructure across NYC.
-* As a user, I want to be able to easily distinguish the three types of infrastructure. 
-* As a user, I want to be able to filter infrastructure to display only what I want to see.
-* As a user, I want to be able to see my favorited locations within the city.
+* As a user, I want to be able to input an address to search for accessible infrastructures near that location.
+* As a user, I want to be able to drag the map to browse accessible infrastructure in different areas.
+* As a user, I want to be able to easily distinguish the three types of infrastructures(ramps, signals, raised sidewalks). 
+* As a user, I want to be able to filter infrastructure by type to display only what I want to see.
+* As a user, I want to be able to filter infrastructure by status to display only currently accessible/inaccessible ones.
+* As a user, I want to be able to filter infrastructure to display only my favorited locations.
+* As a user I want the map to be screen reader compatible so that people with low vision or blindness can access it.
 
 ## Report/Resolve Location Issues - Admin
 As a super user, Admin also has all control over reporting an accessible location as inaccessible by providing a timestamp and additional details. If the place is accessible again, then they can remove the inaccessible flag and mark the place as accessible. 

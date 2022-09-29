@@ -31,10 +31,6 @@ Users that are logged in can save their favorite spots/frequent locations and vi
 * As a user, I want to be able to remove a location from my favorites.
 * As a user, I want to be able to view all my favorited locations.
 
-## Search for Location - User
-Users can use the search bar to search for a new location or destination. The result will show nearby accessible ramps and accessible signals with distance and status.
-* As a user, I want to be able to search for a new location.
-
 ## Report/Resolve Location Issues - User
 Users that are logged in can report an accessible location as inaccessible by providing a timestamp and additional details. If the place is accessible again, then they can remove the inaccessible flag and mark the place as accessible. 
 
@@ -42,9 +38,10 @@ Users that are logged in can report an accessible location as inaccessible by pr
 * As a user, I want to be able to optionally write details about the inaccessibility.
 * As a user, I want to be able to revert an inaccessible location as accessible.
 
-## View Map - User
-Users can view an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
+## Search Location and View Map - User
+Users can use the search bar to search for a new location or destination. The result will show an interactive map of NYC which displays pins representing accessible infrastructure on NYC streets. All the locations of accessible pedestrian signals, pedestrian ramps, and raised crosswalks will be displayed. If a user has favorited a location, that will also be displayed.
 
+* As a user, I want to be able to search for a new location.
 * As a user, I want to be able to browse accessible infrastructure across NYC.
 * As a user, I want to be able to easily distinguish the three types of infrastructure. 
 * As a user, I want to be able to filter infrastructure to display only what I want to see.

@@ -1,5 +1,5 @@
 # Search Map
-issue: #13 #10 #11 #24 #14 #22 #21
+issues: #13 #10 #11 #24 #14 #22 #21
 
 
 # View Map

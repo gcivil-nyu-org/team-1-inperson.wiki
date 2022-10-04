@@ -1,8 +1,8 @@
 # Search Map
 issues: #13 #10 #11 #24 #14 #22 #21
-![Search + filter](https://user-images.githubusercontent.com/31222117/193854613-d2fc411a-7d74-4a02-935b-ca92d6eacfc1.png)
+<img width="881" alt="Search + filter (1)" src="https://user-images.githubusercontent.com/31222117/193854867-c027f606-acf6-4473-be13-f56a62182ebf.png">
 
 
 # View Map
 issues: #23 #15 #12
-![View Map](https://user-images.githubusercontent.com/31222117/193854643-0fe23c7e-4ee7-4d15-a949-5ac9006fabdb.png)
+<img width="881" alt="View Map (1)" src="https://user-images.githubusercontent.com/31222117/193854915-61d10fb4-8f7b-4b59-a1f1-d32b792322e3.png">

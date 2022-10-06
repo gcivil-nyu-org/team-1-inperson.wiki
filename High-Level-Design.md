@@ -1,6 +1,6 @@
 # Search Map
 issues: #13 #10 #11 #24 #14 #22 #21
-<img width="881" alt="Search + filter (1)" src="https://user-images.githubusercontent.com/31222117/193854867-c027f606-acf6-4473-be13-f56a62182ebf.png">
+<img width="881" alt="Search + filter (1)" src="https://user-images.githubusercontent.com/105522725/194333070-cc1d3aec-61b1-4ff9-bbce-cd22c0197010.png">
 
 
 # View Map
